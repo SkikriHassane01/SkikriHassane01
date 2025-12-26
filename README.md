@@ -1,177 +1,78 @@
-<!-- Number of views -->
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=SkikriHassane01&label=Profile%20views&color=0e75b6&style=flat" alt="SkikriHassane" /> 
-</p>
-
-<!------------------------------------------------>
-
-<h3 align="center" style="color: #99efff;">Hi There! 👋 I'm Hassane Skikri</h3>
-
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Computer+Science+Engineer+💻;AI+Engineer+🤖;Generative+AI+%26+RAG+Specialist+🚀" />
-</h1>
-
-<!------------------------------------------------>
-<br/>
-
 <div align="center">
 
-💡 **Computer Science Engineering Student** at **ENSA Fez** specializing in Artificial Intelligence & Deep Learning.
+<img src="https://komarev.com/ghpvc/?username=SkikriHassane01&label=Profile%20views&color=0ea5e9&style=flat-square" alt="Profile Views" />
 
-🤖 Passionate about building production-ready **Generative AI applications, RAG pipelines, and autonomous AI Agents**.
+# Hi, I'm Hassane Skikri 👋
 
-✍️ Sharing tech insights and Deep Learning breakdowns as a writer on **Medium**.
+**AI & Data Science Engineer · Generative AI, RAG & Full-Stack ML Systems**
 
-💻 Check out my competitive programming profile on [LeetCode](https://leetcode.com/hassaneskikri/).
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&height=45&lines=AI+%26+Deep+Learning+Engineer;Generative+AI+%26+RAG+Systems;Computer+Vision+%26+Full-Stack+ML;Building+Production-Ready+AI+Products" alt="Typing SVG" />
+
+Computer Science Engineering (ENSA Fez) · Building production **RAG pipelines, AI agents, computer vision apps, and full-stack ML platforms**.
+
+[![Email](https://img.shields.io/badge/Email-hassaneskikri%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:hassaneskikri@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassane_Skikri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassane-skikri)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://skikrihassane01.github.io/Portfolio/)
+[![Medium](https://img.shields.io/badge/Medium-Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Hassane_01)
+[![Kaggle](https://img.shields.io/badge/Kaggle-hassaneskikri-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/hassaneskikri)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-1F2937?style=for-the-badge&logo=leetcode&logoColor=38BDF8)](https://leetcode.com/hassaneskikri/)
 
 </div>
 
-<br/>
+---
 
-<div align="center"> 
-  <a href="mailto:hassaneskikri@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/hassane-skikri" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://skikrihassane01.github.io/Hassane_Portfolio_With_Chatbot/" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" />
-  </a>
-  <a href="https://medium.com/@Hassane_01" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-  <a href="https://www.kaggle.com/hassaneskikri" target="_blank">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" />
-  </a>
-</div>
+## Featured Projects (Top 6)
 
-<!------------------------------------------------>
+| Project | Domain & Stack | Highlights |
+| :--- | :--- | :--- |
+| **[Deep-Learning-Driven-Virtual-Fashion-Fitting-Final](https://github.com/SkikriHassane01/Deep-Learning-Driven-Virtual-Fashion-Fitting-Final)** | DeepLab · Stable Diffusion · Django | Virtual try-on platform combining body segmentation with prompt-driven garment generation |
+| **[Healthcare-AI-Diagnostic-System](https://github.com/SkikriHassane01/Healthcare-AI-Diagnostic-System)** | React · Flask · PostgreSQL · Docker | Full-stack 6-disease clinical platform — unified **v1 Flask prototype**, **internship docs**, and **v2 full-stack app** |
+| **[Spring-Change-Detection-PySide6-application](https://github.com/SkikriHassane01/Spring-Change-Detection-PySide6-application)** | Python · Streamlit · PySide6 · Plotly | Automotive PTA suspension spring analytics (Capgemini) — unified **v1 web** & **v2 Windows desktop app** |
+| **[Machine-Learning-Algorithms-From-Scratch](https://github.com/SkikriHassane01/Machine-Learning-Algorithms-From-Scratch)** | Python · NumPy · Mathematics | Ground-up implementations of core ML algorithms for mathematical & algorithmic rigor |
+| **[Alzheimer-image-classification-module-version](https://github.com/SkikriHassane01/Alzheimer-image-classification-module-version)** | Deep Learning · Medical MRI · CNN | Modular end-to-end deep learning pipeline for Alzheimer's disease stage classification |
+| **[Portfolio](https://github.com/SkikriHassane01/Portfolio)** | WebGL2 · React · Gemini Copilot | Swiss-editorial AI & ML portfolio with interactive AI assistant + v1 React/Flask archive |
 
-<hr/>
- 
-<h2 align="center">⚒️ Core Technical Stack ⚒️</h2>
-<br/>
+> **🔒 Industry PFE (Private under NDA):** *Intelligent Excel Data Analysis Chatbot — Lear Corporation.* ReAct AI Agent & RAG system for natural-language querying, statistical analysis, and automated visualization over production datasets (local Mistral-7B, FastAPI, ChromaDB, React).
+
+---
+
+## Organized Project Collections
+
+| Collection | Contents | Count |
+| :--- | :--- | :---: |
+| **[kaggle-ml-dl-notebooks](https://github.com/SkikriHassane01/kaggle-ml-dl-notebooks)** | Computer Vision CNNs, Tabular ML/Regression, NLP & Kaggle explorations | 22 projects |
+| **[end-to-end-ml-projects](https://github.com/SkikriHassane01/end-to-end-ml-projects)** | Research-to-deployment ML apps (AWS, Elastic Beanstalk, Heroku, H2O AutoML) | 7 projects |
+| **[data-analytics-and-bi-projects](https://github.com/SkikriHassane01/data-analytics-and-bi-projects)** | Power BI, Tableau, SQL, Excel dashboards & exploratory data analysis | 6 projects |
+| **[ai-ds-learning-notes](https://github.com/SkikriHassane01/ai-ds-learning-notes)** | Structured notes on Python, Statistics, Feature Engineering, Supervised ML, Plotly & Streamlit | 8 guides |
+
+---
+
+## More Selected Repositories
+
+- **Computer Vision & Medical AI:** [Skin Lesion Classification & Segmentation](https://github.com/SkikriHassane01/Medical-Image-Analysis-System-for-Skin-Lesion-Classification-Segmentation) · [ANPR with YOLOv8 & EasyOCR](https://github.com/SkikriHassane01/Automatic-number-plate-recognition-with-Yolov8-and-EasyOCR) · [Face Recognition with Real-Time DB](https://github.com/SkikriHassane01/Face-Recognition-with-Real-Time-Database)
+- **AI Agents & Fundamentals:** [Flappy Bird AI with NEAT](https://github.com/SkikriHassane01/Flappy-Bird-AI-with-NEAT) · [Custom Chatbot (PyTorch + Azure OpenAI)](https://github.com/SkikriHassane01/Create-a-Custom-ChatBot-with-pytorch-and-Azure-OpenAI-API-model) · [Algorithms & Data Structures](https://github.com/SkikriHassane01/Algorithms-and-Data-Structures)
+- **Roadmaps:** [Data Science Roadmap (Zero to Hero)](https://github.com/SkikriHassane01/Data-Science-Roadmap-from-zero-to-hero) · [Full Generative AI Roadmap](https://github.com/SkikriHassane01/Full-Generative-Ai-Complete-Roadmap)
+- **Interactive Frontend & 3D Web:** [Coca-Cola Ice-Cold V3](https://github.com/SkikriHassane01/coca-cola-ice-cold-v3) · [Luxury Smartwatch Landing](https://github.com/SkikriHassane01/luxury-smartwatch-landing)
+
+---
+
+## Tech Stack
 
 <div align="center">
-  <!-- Languages & Core Frameworks -->
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,docker,aws,azure" />
-  <br/>
-  <!-- Data Engineering & Web AI Deployments -->
-  <img src="https://skillicons.dev/icons?i=fastapi,django,react,mysql,mongodb,vscode" />
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java,git,github,docker,aws,azure" alt="Languages & Cloud" />
+<br />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,fastapi,django,flask,react,tailwind,postgres,mongodb" alt="AI & Full-Stack" />
+
 </div>
 
-<br/>
+---
+
+## GitHub Stats
 
 <div align="center">
-  <p>
-    <!-- Deep Learning & Generative AI Badges -->
-    <a href="#"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"></a>
-    <a href="#"><img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white"></a>
-    <a href="#"><img alt="Scikit-Learn" src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"></a>
-    <a href="#"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-1C3C3A?style=for-the-badge&logo=chainlink&logoColor=white"></a>
-    <br/>
-    <!-- Data & Visualization Ecosystem -->
-    <a href="#"><img alt="NumPy" src="https://img.shields.io/badge/Numpy-013243.svg?style=for-the-badge&logo=numpy&logoColor=white"></a>
-    <a href="#"><img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white"></a>
-    <a href="#"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"></a>
-    <a href="#"><img alt="Power BI" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=microsoft-power-bi&logoColor=black"></a>
-    <a href="#"><img alt="Tableau" src="https://img.shields.io/badge/Tableau-E97628?style=for-the-badge&logo=tableau&logoColor=white"></a>
-  </p>
-</div>
-
-<hr/>
-
-<h2>📕 Highlighted Engineering & AI Projects</h2>
-
-<table>
-<!-- Project 1: PFE Chatbot (Private) -->
-  <tr>
-    <td>
-      <a href="#">
-        <img width="400" src="https://img.shields.io/badge/🔒_LEAR_CORPORATION_PROJECT-Private_Repository-red?style=for-the-badge&logo=github&logoColor=white&labelColor=2b3137" alt="Private Repository">
-      </a>
-      <br><br>
-      <p align="center"><i>⚠️ Repository restricted due to NDA & corporate data security protocols.</i></p>
-    </td>
-    <td>
-      <b>PFE: Intelligent Excel Data Analysis Chatbot</b><br>
-      An intelligent RAG application and ReAct AI Agent developed at Lear Corporation to handle natural language querying, automated statistical analysis, and dynamic visualization over complex production datasets using a local Mistral-7B model, FastAPI, ChromaDB, and React.
-    </td>
-  </tr>
-  
-  <!-- Project 2: Virtual Try-On -->
-  <tr>
-    <td>
-      <a href="https://github.com/SkikriHassane01/Deep-Learning-Driven-Virtual-Fashion-Fitting-Final">
-        <img width="400" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=SkikriHassane01&repo=Deep-Learning-Driven-Virtual-Fashion-Fitting-Final&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=true" alt="Virtual Fashion Fitting">
-      </a>
-    </td>
-    <td>
-      <b>Deep Learning Virtual Fashion Fitting System</b><br>
-      A virtual try-on system that combines DeepLab human body segmentation with Stable Diffusion for text-to-image garment generation, served via a clean web interface.
-    </td>
-  </tr>
-
-  <!-- Project 3: NEAT Flappy Bird -->
-  <tr>
-    <td>
-      <a href="https://github.com/SkikriHassane01/Flappy-Bird-AI-with-NEAT">
-        <img width="400" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=SkikriHassane01&repo=Flappy-Bird-AI-with-NEAT&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=true" alt="Flappy Bird AI NEAT">
-      </a>
-    </td>
-    <td>
-      <b>Flappy Bird AI via NeuroEvolution of Augmenting Topologies (NEAT)</b><br>
-      An implementation of the NEAT evolutionary algorithm to train artificial neural networks to autonomously master gameplay mechanics in real-time.
-    </td>
-  </tr>
-
-  <!-- Project 4: Healthcare AI -->
-  <tr>
-    <td>
-      <a href="https://github.com/SkikriHassane01/Healthcare-AI-Diagnostic-System">
-        <img width="400" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=SkikriHassane01&repo=Healthcare-AI-Diagnostic-System&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=true" alt="Healthcare AI Diagnostic System">
-      </a>
-    </td>
-    <td>
-      <b>Healthcare AI Diagnostic System</b><br>
-      An end-to-end medical prediction network integrating six machine learning architectures to provide multi-disease diagnosis paired with a history tracking module.
-    </td>
-  </tr>
-
-  <!-- Project 5: Capgemini Component Tracking -->
-  <tr>
-    <td>
-      <a href="https://github.com/SkikriHassane01/Spring-Change-Detection-Application">
-        <img width="400" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=SkikriHassane01&repo=Spring-Change-Detection-Application&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=true" alt="Spring Change Detection Application">
-      </a>
-    </td>
-    <td>
-      <b>Automotive Spring Change Detection App</b><br>
-      A high-performance data analysis tool engineered during a Capgemini internship utilizing Streamlit to parse, compare, and isolate mechanical variation patterns in production line records.
-    </td>
-  </tr>
-
-  <!-- Project 6: Portfolio Chatbot -->
-  <tr>
-    <td>
-      <a href="https://github.com/SkikriHassane01/Hassane_Portfolio_With_Chatbot">
-        <img width="400" src="https://denvercoder1-github-readme-stats.vercel.app/api/pin/?username=SkikriHassane01&repo=Hassane_Portfolio_With_Chatbot&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866&show_icons=true" alt="Portfolio With Chatbot">
-      </a>
-    </td>
-    <td>
-      <b>Personal Engineering Portfolio with Built-in AI Chatbot</b><br>
-      A custom-designed minimalist professional portfolio equipped with an interactive AI agent running locally to act as a responsive digital assistant for profile queries.
-    </td>
-  </tr>
-</table>
-<hr/>
-
-<h2 align="center">⚡ Developer Statistics ⚡</h2>
-<br>
-<div align="center">
-  <img width="390" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=SkikriHassane01&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width="390" src="https://github-readme-stats-salesp07.vercel.app/api?username=SkikriHassane01&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/><br/>
-  <img width="400" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=SkikriHassane01&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+  <img height="165" src="https://github-readme-streak-stats-salesp07.vercel.app/?user=SkikriHassane01&count_private=true&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats-salesp07.vercel.app/api?username=SkikriHassane01&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Stats" />
+  <br />
+  <img height="150" src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=SkikriHassane01&hide=HTML&langs_count=8&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" />
 </div>
